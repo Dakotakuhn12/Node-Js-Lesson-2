@@ -1,0 +1,8 @@
+POST http://localhost:3000/snacks
+Content-Type: application/json
+
+{
+    "name": "choclate",
+    "price": 5.35,
+    "qty": 3
+}

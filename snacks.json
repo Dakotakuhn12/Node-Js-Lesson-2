@@ -1,0 +1,32 @@
+[
+  {
+    "name": "chips",
+    "price": 1.5,
+    "qty": 12
+  },
+  {
+    "name": "cookies",
+    "price": 1.9,
+    "qty": 10
+  },
+  {
+    "name": "salsa",
+    "price": 1.75,
+    "qty": 5
+  },
+  {
+    "name": "peanuts",
+    "price": 0.75,
+    "qty": 35
+  },
+  {
+    "name": "peanuts",
+    "price": 0.75,
+    "qty": 35
+  },
+  {
+    "name": "choclate",
+    "price": 5.35,
+    "qty": 3
+  }
+]
