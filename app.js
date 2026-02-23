@@ -27,13 +27,13 @@ app.get("/snacks", (req, res) => {
     );
   }
   if (price) {
-    //demo sending back diffferent status
+    //demo sending back different status
     const snacks = data.filter((obj) => {
       return obj.price <= price;
     });
     if (!snacks) {
       //empty array
-      return res.status(404).json({ eerror: "No snacks found" });
+      return res.status(404).json({ error: "No snacks found" });
     }
     return res.send(snacks);
   }
